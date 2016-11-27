@@ -1,4 +1,3 @@
-# Introduction
 This GitHub Repository is being used as a repository for [@Saurik](https://twitter.com/saurik)'s [Cydia](https://cydia.saurik.com/).
 [Cydia](https://cydia.saurik.com/) is a package manager for jailbroken iDevices; imagine an App Store alternative.
 
